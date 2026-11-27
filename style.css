@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -6,17 +7,18 @@
 
 body {
     font-family: Arial, sans-serif;
+    background-color: white;
 }
 
 .hh {
     width: 100%;
-    background-color: white;
+    padding: 20px 0;
 }
 
 .hh-inner {
     max-width: 1240px;
     margin: auto;
-    padding: 18px 24px;
+    padding: 0 24px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -28,7 +30,7 @@ body {
 
 .mn {
     display: flex;
-    gap: 32px;
+    gap: 34px;
 }
 
 .mn p {
@@ -42,11 +44,15 @@ body {
     gap: 24px;
 }
 
+.right p {
+    font-size: 14px;
+}
+
 .right button {
     background-color: #8bac3e;
     color: white;
     border: none;
-    padding: 12px 22px;
+    padding: 11px 22px;
     border-radius: 30px;
 }
 
@@ -62,9 +68,116 @@ body {
     margin: 5px;
 }
 
+.section1 {
+    max-width: 1240px;
+    margin: auto;
+    padding: 28px 24px 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 64px;
+}
+
+.green {
+    width: 45%;
+}
+
+.green h1 {
+    font-size: 56px;
+    font-weight: 500;
+    color: #8bac3e;
+    line-height: 1.15;
+    margin-bottom: 24px;
+}
+
+.green p {
+    font-size: 16px;
+    color: #757575;
+    line-height: 1.65;
+    margin-bottom: 32px;
+}
+
+.btns {
+    display: flex;
+    gap: 16px;
+}
+
+.btns button {
+    padding: 13px 26px;
+    border: none;
+    border-radius: 30px;
+    background-color: #8bac3e;
+    color: white;
+}
+
+.btns button:nth-child(2) {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.photo {
+    width: 480px;
+    height: 480px;
+    position: relative;
+}
+
+.halo {
+    width: 480px;
+    height: 480px;
+    border-radius: 50%;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.halo img {
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+}
+
+.card {
+    position: absolute;
+    left: -28px;
+    bottom: 24px;
+    background-color: white;
+    padding: 14px 22px 14px 16px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.card > img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.card h3 {
+    font-size: 14px;
+    color: #222;
+    margin-bottom: 2px;
+}
+
+.card p {
+    font-size: 12px;
+    color: #8c8c8c;
+    margin-bottom: 6px;
+}
+
+.stars {
+    width: 75px;
+}
+
 @media (max-width: 500px) {
     .hh-inner {
-        padding: 10px 12px;
+        padding: 0 12px;
+    }
+
+    .logo img {
+        width: 110px;
     }
 
     .mn {
@@ -80,11 +193,80 @@ body {
     }
 
     .right button {
-        font-size: 12px;
+        font-size: 11px;
         padding: 8px 12px;
     }
 
     .menu {
         display: block;
+    }
+
+    .section1 {
+        flex-direction: column;
+        padding: 25px 14px;
+        gap: 35px;
+    }
+
+    .green {
+        width: 100%;
+    }
+
+    .green h1 {
+        font-size: 34px;
+        margin-bottom: 16px;
+    }
+
+    .green p {
+        font-size: 14px;
+        margin-bottom: 22px;
+    }
+
+    .btns {
+        gap: 10px;
+    }
+
+    .btns button {
+        font-size: 13px;
+        padding: 10px 18px;
+    }
+
+    .photo {
+        width: 280px;
+        height: 280px;
+    }
+
+    .halo {
+        width: 280px;
+        height: 280px;
+    }
+
+    .halo img {
+        width: 224px;
+        height: 224px;
+    }
+
+    .card {
+        left: 0;
+        bottom: -8px;
+        padding: 10px 12px;
+        gap: 10px;
+    }
+
+    .card > img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .card h3 {
+        font-size: 12px;
+    }
+
+    .card p {
+        font-size: 11px;
+        margin-bottom: 4px;
+    }
+
+    .stars {
+        width: 65px;
     }
 }
