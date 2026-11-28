@@ -204,13 +204,13 @@ body {
 
 .cat-list {
     display: flex;
-    gap: 20px;
+    gap: 40px;
     margin-top: 36px;
     padding-bottom: 6px;
 }
 
 .cat-card {
-    min-width: 230px;
+    min-width: 210px;
     height: 175px;
     border-radius: 10px;
     padding: 24px 16px;
@@ -386,5 +386,11 @@ body {
 }
 .cat-list{
     flex-direction: column;
+}
+.cat-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
 }
 }
